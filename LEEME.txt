@@ -1,0 +1,19 @@
+Página personal de Martín Reiris — versión actual
+
+CONTENIDO
+index.html: página principal.
+assets/: estilos, JavaScript, imagen de la manzana, CV y datos.
+pdf/publicaciones/: 36 artículos.
+pdf/estudiantes/: 8 tesis y monografías.
+
+PARA VERLA
+Descomprimir el ZIP y abrir index.html con Safari o Chrome. Mantener juntas todas las carpetas.
+
+PARA PUBLICAR EN CMAT
+Subir index.html y las carpetas assets y pdf al directorio web asignado.
+
+PARA PUBLICAR EN GITHUB PAGES
+Crear el repositorio público mreiris.github.io. Subir el contenido descomprimido a la raíz del repositorio (index.html debe quedar en la raíz). En Settings > Pages seleccionar Deploy from a branch, main y / (root). La dirección será https://mreiris.github.io/.
+
+EDICIÓN
+El contenido visible está en index.html. Los estilos están en assets/style.css y la navegación y filtros en assets/app.js. Los JSON conservan datos auxiliares; editarlos no cambia automáticamente el HTML.
