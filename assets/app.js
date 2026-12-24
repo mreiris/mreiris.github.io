@@ -4,8 +4,8 @@ window.addEventListener('hashchange',navigate);navigate();
 const search=document.getElementById('search'),year=document.getElementById('year'),pubs=[...document.querySelectorAll('.publication')];
 function filter(){let q=search.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),n=0;pubs.forEach(p=>{p.hidden=!(p.textContent.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(q)&&(!year.value||year.value===p.dataset.year));if(!p.hidden)n++});document.getElementById('count').textContent=n+(document.documentElement.lang==='en'?' publications':' publicaciones');document.getElementById('empty').hidden=n!==0}
 search.addEventListener('input',filter);year.addEventListener('change',filter);filter();
-try{document.body.classList.toggle('dark',localStorage.getItem('theme')==='dark')}catch(e){}
-document.getElementById('theme').addEventListener('click',()=>{document.body.classList.toggle('dark');try{localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light')}catch(e){}});
+try{document.body.classList.toggle('dark',localStorage.getItem('theme-geist')!=='light')}catch(e){}
+document.getElementById('theme').addEventListener('click',()=>{document.body.classList.toggle('dark');try{localStorage.setItem('theme-geist',document.body.classList.contains('dark')?'dark':'light')}catch(e){}});
 
 // Assemble email links in the browser to limit basic address harvesting.
 document.querySelectorAll('[data-email]').forEach(link=>{const address=atob(link.dataset.email);link.href='mailto:'+address;if(link.dataset.emailLabel!=='Contacto')link.textContent=address;link.removeAttribute('data-email');link.removeAttribute('data-email-label')});
