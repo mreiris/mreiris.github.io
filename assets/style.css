@@ -49,4 +49,4 @@ h1,h1 em{font-weight:800}h2,.lead{font-weight:700}h3{font-weight:700}.brand,.bra
 
 .areas>div>span{font-weight:800}
 
-.supplementary-group{margin-top:32px}.supplementary-publication{padding:15px 0;border-bottom:1px solid var(--line)}.supplementary-publication>div{display:flex;align-items:center;justify-content:space-between;gap:20px}.supplementary-publication h3{margin:0}.supplementary-publication .publication-links{flex-shrink:0}
+.supplementary-group{margin-top:32px}.supplementary-publication{padding:15px 0;border-bottom:1px solid var(--line)}.supplementary-publication>div{display:flex;align-items:center;justify-content:space-between;gap:20px}.supplementary-publication h3{margin:0;font-size:16px;font-weight:400;line-height:1.45}.supplementary-publication .publication-links{flex-shrink:0}
